@@ -1,0 +1,6 @@
+@trusted_kos_api_HostAddress = http://localhost:5219
+
+GET {{trusted_kos_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

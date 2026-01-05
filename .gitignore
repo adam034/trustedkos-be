@@ -1,0 +1,23 @@
+# build results
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# logs
+*.log
+
+# environment / secrets
+appsettings.Development.json
+appsettings.Local.json
+appsettings.json
